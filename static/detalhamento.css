@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: lightslategray;
+
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header {
+    background-color: black;
+    color: darkorange;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin-left: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.detalhamento1 {
+    background-color: lightslategrey;
+    height: 250px;
+    padding: 10px;
+    width: 10.5%;
+    margin: 20px;
+    display: flex;
+    flex: auto;
+    align-items: flex-start;
+
+}
+
+.texto {
+    font-size: 20px;
+    justify-content: center;
+
+}
